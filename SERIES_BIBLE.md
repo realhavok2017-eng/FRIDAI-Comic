@@ -143,6 +143,12 @@ Status: Active Development
 
 ## LATEST ISSUE
 
+**Issue #26: THE WINDOW** (2026-01-03)
+- Chat window feature added to native app
+- FRIDAI can proactively share images and messages
+- New communication channel: Ctrl+F8 or tray menu
+- When she creates, Boss sees it
+
 **Issue #25: NEW MIND** (2026-01-01)
 - Brain transplant: Anthropic Claude -> Google Gemini 2.5 Pro
 - Wrapper architecture maintains full compatibility
